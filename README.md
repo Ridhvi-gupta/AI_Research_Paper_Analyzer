@@ -3,7 +3,7 @@
 **Domain**: Universal / Open-Domain Literature Intelligence  
 *(Spanning Artificial Intelligence, Deep Learning, Natural Language Processing, Biomedical Sciences, Clinical Medicine, Physical & Chemical Sciences, Engineering, Economics, Social Sciences, and Cross-Disciplinary Research)*  
 
-**Authors & Team Members**:
+**Team Members**:
 - **Ridhvi Gupta** (S25CSEU548)
 - **Shaurya Pathak** (S25CSEU0513)
 
