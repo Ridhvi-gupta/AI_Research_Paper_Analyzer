@@ -4,8 +4,8 @@
 *(Spanning Artificial Intelligence, Deep Learning, Natural Language Processing, Biomedical Sciences, Clinical Medicine, Physical & Chemical Sciences, Engineering, Economics, Social Sciences, and Cross-Disciplinary Research)*  
 
 **Team Members**:
-- **Ridhvi Gupta** (S25CSEU548)
-- **Shaurya Pathak** (S25CSEU0513)
+- **Ridhvi Gupta** 
+- **Shaurya Pathak** 
 
 ---
 
