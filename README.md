@@ -5,7 +5,6 @@
 
 **Team Members**:
 - **Ridhvi Gupta** 
-- **Shaurya Pathak** 
 
 ---
 
