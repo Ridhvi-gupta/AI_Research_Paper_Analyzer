@@ -53,6 +53,7 @@ def extract_text_from_docx_bytes(file_bytes: bytes) -> str:
     return '\n\n'.join(paragraphs)
 
 # Test creating a real mock docx in memory and extracting it
+
 buf = io.BytesIO()
 with zipfile.ZipFile(buf, 'w') as z:
     z.writestr('word/document.xml', '''<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
