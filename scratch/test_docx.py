@@ -12,8 +12,9 @@ def extract_text_from_docx_bytes(file_bytes: bytes) -> str:
             # Gather all potential word XML streams
             namelist = docx.namelist()
             doc_xmls = [f for f in namelist if f.startswith('word/') and f.endswith('.xml')]
-            # Prioritize document.xml, then document2.xml, then tables/headers
             
+            # Prioritize document.xml, then document2.xml, then tables/headers
+
             doc_xmls.sort(key=lambda x: (0 if 'document' in x else 1, x))
 
             for xml_file in doc_xmls:
