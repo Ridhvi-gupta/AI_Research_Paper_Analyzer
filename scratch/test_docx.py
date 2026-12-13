@@ -9,8 +9,9 @@ def extract_text_from_docx_bytes(file_bytes: bytes) -> str:
     paragraphs = []
     try:
         with zipfile.ZipFile(io.BytesIO(file_bytes)) as docx:
-            # Gather all potential word XML streams
             
+            # Gather all potential word XML streams
+
             namelist = docx.namelist()
             doc_xmls = [f for f in namelist if f.startswith('word/') and f.endswith('.xml')]
 
