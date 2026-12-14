@@ -2,6 +2,7 @@ import sys, os
 sys.path.insert(0, os.path.abspath('.'))
 
 # We can inspect if any module or logic in app.py fails for each page name
+
 PAGES = [
     "🏠 Home",
     "🚀 Upload & Analyze Hub",
