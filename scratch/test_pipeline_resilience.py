@@ -7,6 +7,7 @@ from src.clustering import perform_universal_clustering
 from src.document_exporter import export_modified_file, build_modified_document_content
 
 print("--- 1. Testing Universal DOCX Extraction ---")
+
 # Create mock DOCX with tables & paragraphs
 docx_buf = io.BytesIO()
 with zipfile.ZipFile(docx_buf, 'w') as z:
