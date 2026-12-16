@@ -9,6 +9,8 @@ from src.document_exporter import export_modified_file, build_modified_document_
 print("--- 1. Testing Universal DOCX Extraction ---")
 
 # Create mock DOCX with tables & paragraphs
+
+
 docx_buf = io.BytesIO()
 with zipfile.ZipFile(docx_buf, 'w') as z:
     z.writestr('word/document.xml', '''<?xml version="1.0" encoding="UTF-8"?>
