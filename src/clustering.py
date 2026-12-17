@@ -55,6 +55,7 @@ def perform_universal_clustering(papers_dict: dict, k: int = 2) -> dict:
     k = max(1, min(k, n_docs))
 
     # Guard against empty corpus or stop-words only
+    
     has_words = any(len(re.findall(r'\b[a-zA-Z]{2,}\b', text)) > 0 for text in corpus)
     if not has_words:
         return {"error": "The uploaded documents contain insufficient textual content for semantic clustering."}
