@@ -65,6 +65,7 @@ def predict_gap_probability(sentence: str) -> float:
             pass
 
     # Structural Syntactic Concession Evaluator (Domain-Agnostic)
+    
     s_low = sentence.lower()
     score = 0.15
 
