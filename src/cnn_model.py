@@ -70,13 +70,14 @@ def predict_gap_probability(sentence: str) -> float:
     score = 0.15
 
     # 1. Structural contrast patterns (e.g. "although X, Y fails", "despite X, Y cannot")
-    
+
     if re.search(r'\b(although|despite|in spite of|nevertheless|yet|whereas)\b', s_low):
         score += 0.25
     if re.search(r'\b(however|nonetheless|conversely)\b', s_low):
         score += 0.20
 
     # 2. Deficit & Failure patterns (e.g. "fails to", "inability to", "degrades rapidly", "does not scale")
+    
     if re.search(r'\b(fails? to|cannot|unable to|inability|degrades?|deteriorates?|suboptimal)\b', s_low):
         score += 0.30
 
