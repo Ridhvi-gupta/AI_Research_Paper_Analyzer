@@ -77,11 +77,12 @@ def predict_gap_probability(sentence: str) -> float:
         score += 0.20
 
     # 2. Deficit & Failure patterns (e.g. "fails to", "inability to", "degrades rapidly", "does not scale")
-    
+
     if re.search(r'\b(fails? to|cannot|unable to|inability|degrades?|deteriorates?|suboptimal)\b', s_low):
         score += 0.30
 
     # 3. Resource & Complexity bottlenecks (e.g. "computationally prohibitive", "memory bound", "lack of")
+    
     if re.search(r'\b(prohibitive|unviable|bottleneck|quadratic|expensive|scarcity|dearth|lack of)\b', s_low):
         score += 0.30
 
