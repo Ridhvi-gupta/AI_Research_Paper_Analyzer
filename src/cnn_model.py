@@ -82,11 +82,12 @@ def predict_gap_probability(sentence: str) -> float:
         score += 0.30
 
     # 3. Resource & Complexity bottlenecks (e.g. "computationally prohibitive", "memory bound", "lack of")
-    
+
     if re.search(r'\b(prohibitive|unviable|bottleneck|quadratic|expensive|scarcity|dearth|lack of)\b', s_low):
         score += 0.30
 
     # 4. Explicit limitation/future assertions
+    
     if re.search(r'\b(limitation|drawback|future work|unaddressed|unresolved|open question)\b', s_low):
         score += 0.35
 
