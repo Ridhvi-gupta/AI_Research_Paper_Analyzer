@@ -82,6 +82,7 @@ def get_lexicon_summary() -> dict:
     base_set = set(BASE_GAP_INDICATORS)
     learned_only = active - base_set
     return {
+        
         "total_active_triggers": len(active),
         "base_triggers": len(base_set),
         "dynamically_learned_triggers": len(learned_only),
