@@ -77,6 +77,7 @@ def induce_gap_vocabulary_from_corpus(sentences: list[str], top_n: int = 15) -> 
     return newly_discovered
 
 def get_lexicon_summary() -> dict:
+    
     """Returns statistics regarding active base vs learned triggers."""
     
     active = load_learned_triggers()
