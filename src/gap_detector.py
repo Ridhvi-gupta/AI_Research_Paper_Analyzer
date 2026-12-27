@@ -3,6 +3,7 @@ from src.gap_rules import detect_gap_indicators, rule_score, load_learned_trigge
 from src.cnn_model import predict_gap_probability, batch_predict_gap_probabilities
 
 def analyze_sentence(sentence: str, confidence_threshold: float = 0.38) -> dict:
+    
     """
     Analyzes an individual sentence using hybrid NLP rules and 1D-CNN sequence modeling.
     Returns matched cues, probability metrics, and candidate status.
