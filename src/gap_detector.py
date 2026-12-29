@@ -8,7 +8,7 @@ def analyze_sentence(sentence: str, confidence_threshold: float = 0.38) -> dict:
     Analyzes an individual sentence using hybrid NLP rules and 1D-CNN sequence modeling.
     Returns matched cues, probability metrics, and candidate status.
     """
-    
+
     indicators = detect_gap_indicators(sentence)
     nlp_sc = rule_score(sentence, indicators)
     cnn_sc = predict_gap_probability(sentence)
@@ -33,6 +33,7 @@ def analyze_sentence(sentence: str, confidence_threshold: float = 0.38) -> dict:
     }
 
 def batch_detect_gaps(sentences: list[str], doc_name: str = "Paper", threshold: float = 0.38) -> list[dict]:
+    
     """
     Fast vectorized evaluation for all sentences in a document.
     """
