@@ -33,10 +33,11 @@ def analyze_sentence(sentence: str, confidence_threshold: float = 0.38) -> dict:
     }
 
 def batch_detect_gaps(sentences: list[str], doc_name: str = "Paper", threshold: float = 0.38) -> list[dict]:
-    
+
     """
     Fast vectorized evaluation for all sentences in a document.
     """
+    
     if not sentences:
         return []
 
