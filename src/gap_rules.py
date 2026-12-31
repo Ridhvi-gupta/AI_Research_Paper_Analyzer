@@ -107,5 +107,6 @@ def detect_gap_indicators(sentence: str) -> list[str]:
 
 def rule_score(sentence: str, precomputed_matches: list[str] = None) -> float:
     """Calculate rule-based gap confidence score from matched triggers."""
+    
     matches = precomputed_matches if precomputed_matches is not None else detect_gap_indicators(sentence)
     return min(len(matches) / 2.0, 1.0) if matches else 0.0
