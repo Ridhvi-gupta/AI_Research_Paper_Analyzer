@@ -47,8 +47,7 @@ def save_learned_triggers(triggers: set | list) -> None:
         json.dump(clean_list, f, indent=2)
 
 def induce_gap_vocabulary_from_corpus(sentences: list[str], top_n: int = 15) -> list[str]:
-    """
-    Self-learning routine: inspects cross-domain sentences (bio, AI, physics, chemistry),
+    """Self-learning routine: inspects cross-domain sentences (bio, AI, physics, chemistry),
     discovers contrastive, limitation, and boundary candidate expressions,
     and returns newly induced triggers, automatically persisting them.
     """
@@ -106,7 +105,7 @@ def detect_gap_indicators(sentence: str) -> list[str]:
     return [cue for cue in active_triggers if cue in sent_lower]
 
 def rule_score(sentence: str, precomputed_matches: list[str] = None) -> float:
-    
+
     """Calculate rule-based gap confidence score from matched triggers."""
 
     matches = precomputed_matches if precomputed_matches is not None else detect_gap_indicators(sentence)
